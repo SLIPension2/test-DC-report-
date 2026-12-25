@@ -1,5 +1,67 @@
 {
-  "date": "2026.12.23",
-  "volume": [],
-  "return": []
+  "date": "2026.12.24",
+  "volume": [
+    {
+      "name": "RISE 200",
+      "detail": "",
+      "volume": 75056486865,
+      "change_pct": -0.57
+    },
+    {
+      "name": "RISE 삼성전자SK하이닉스채권혼합50",
+      "detail": "",
+      "volume": 50058406186,
+      "change_pct": -0.43
+    },
+    {
+      "name": "HANARO Fn K-반도체",
+      "detail": "",
+      "volume": 20136268834,
+      "change_pct": -0.7
+    },
+    {
+      "name": "RISE 현대차고정피지컬AI",
+      "detail": "",
+      "volume": 18957031850,
+      "change_pct": 3.07
+    },
+    {
+      "name": "RISE 머니마켓액티브",
+      "detail": "",
+      "volume": 17147713634,
+      "change_pct": -0.01
+    }
+  ],
+  "return": [
+    {
+      "name": "RISE 코리아AI데이터센터TOP10",
+      "detail": "",
+      "volume": 1514188652,
+      "change_pct": 4.3
+    },
+    {
+      "name": "RISE 현대차고정피지컬AI",
+      "detail": "",
+      "volume": 18957031850,
+      "change_pct": 3.07
+    },
+    {
+      "name": "RISE 2차전지TOP10인버스(합성)",
+      "detail": "",
+      "volume": 580363572,
+      "change_pct": 2.9
+    },
+    {
+      "name": "RISE 팔라듐선물(H)",
+      "detail": "",
+      "volume": 67860847,
+      "change_pct": 2.32
+    },
+    {
+      "name": "RISE AI플랫폼",
+      "detail": "",
+      "volume": 84770705,
+      "change_pct": 1.91
+    }
+  ]
 }
